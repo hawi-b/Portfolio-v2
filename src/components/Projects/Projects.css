@@ -1,70 +1,100 @@
-#projects{
-    margin-top: 100px;
-    .view-all{
-        display:flex;
-        flex-direction: row;
-    .selected{
-        text-align:left;
-        margin: 10px 100px 20px;
-        h1{
-        color: rgba(255, 100, 90, 0.6);
-        font-weight:600;
-        font-size: 18px;
-        margin-bottom: -20px;
-        }
-        p{
-            width:350px;
-            overflow-wrap: anywhere;
-            letter-spacing: 0.8px;
-            font-size: 27px;
-            font-weight: 600;
-            color:rgba(0, 0, 0, 0.6);
-            margin-bottom: -20px;
-        }
-    }
-    .view-all-btn{
-        margin-left:380px;
-        margin-top: 60px;
-        font-size:16px;
-    width:160px;
-    height:40px;
-    background:rgba(255,255,255,0.6);
-    border-radius:999px;
-    border-color: black;
-    }
+#projects {
+  margin-top: 100px;
 }
+
+#projects .view-all {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 0 100px;
 }
-.projects-content{
-    display:grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    margin-left: 80px;
-    margin-right: 80px;
-    gap: 20px;
-    margin-bottom: 100px;
-    .project-1, .project-2, .project-3{
-        padding: 20px 20px 20px 5px;
-        border-radius: 10px;
-        .card-img-top{
-            width:100%;
-            height:100%;
-            border-radius: 10px;
-            object-fit: cover;
-        }
-        .card{
-            background:rgba(250, 250, 250, 0.6);
-            border-radius:15px;
-            overflow:hidden;
-            box-shadow:0 4px 10px rgba(0,0,0,0.1);}
-        .card-body{
-            padding:15px;}
-        .card-text{
-            font-size:20px;
-            font-weight:600;
-            text-align:center;
-            color:rgba(0, 0, 0, 0.9);}
-        .card-img-top{
-            width:100%;
-            height:250px;
-            object-fit:cover;}
-            }
+
+#projects .view-all .selected {
+  max-width: 420px;
+  text-align: left;
+}
+
+#projects .view-all .selected h1 {
+  margin: 0;
+  color: rgba(255, 100, 90, 0.65);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.04em;
+}
+
+#projects .view-all .selected p {
+  margin: 8px 0 0;
+  overflow-wrap: anywhere;
+  letter-spacing: 0.4px;
+  line-height: 1.35;
+  font-size: 27px;
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+#projects .view-all .all-projects {
+  flex-shrink: 0;
+}
+
+#projects .view-all .view-all-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 165px;
+  height: 40px;
+  border: 1px solid #000000;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #000000;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#projects .view-all .view-all-btn:hover {
+  background: #000000;
+  color: #ffffff;
+}
+
+.projects-content {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin: 40px 100px 100px;
+}
+
+.projects-content .card {
+  overflow: hidden;
+  border-radius: 15px;
+  background: rgba(250, 250, 250, 0.6);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projects-content .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.projects-content .card-img-top {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.projects-content .card-body {
+  padding: 16px;
+}
+
+.projects-content .card-text {
+  margin: 8px 0;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.9);
 }

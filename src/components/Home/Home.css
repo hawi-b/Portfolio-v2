@@ -1,128 +1,178 @@
-html,body{
-    margin:0%;
-    padding:0%;
+.home .header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 24px 100px 0;
 }
-*{
-    box-sizing:border-box;
-    font-family:Calibri;
+
+.home .header .header-spacer {
+  width: 130px;
+  flex-shrink: 0;
 }
-.home-details .img .image{
-  background-repeat: no-repeat;  
-  background-size: cover;       
-  width: 500px;
-    height: 500px;
-    border-radius: 50%;
-    object-fit: cover; 
-  margin-left:20%;
-  margin-top: 5%;
-  padding:20px 10px 20px 20px;
+
+.home .header .navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
 }
-.home .header{
-    display:flex;
-    justify-content: space-between;
-    padding: 20px 200px 0px 100px;
-    gap:40px;
-    .navbar {
-    display:flex;
-    justify-content: center;
-    padding-top:25px;
-    margin-left: 170px;
-    margin-right: 250px;
+
+.home .header .navbar span a {
+  font-size: 16px;
+  font-weight: 500;
+  color: #000000;
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
+
+.home .header .navbar span a:hover {
+  color: rgba(255, 100, 90, 0.85);
 }
-.home .header .navbar{
-    margin-left:100px;
-}
-.home .header .navbar span{
-    margin-left: 25px;
-    font-weight: 500;
-    a{
-        font-size: 23px;
-        font-weight: 500;
-        color:black;
-        text-decoration: none;
-    }
-}
+
 .home .header .navbar .toggle {
-    display: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #000000;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
 }
-.home .header .btn{
-    display:flex;
-    padding-left: 150px;
-    padding-top: 10px;
-    .connects{
-    font-size:20px;
-    width:150px;
-    height:40px;
-    background:rgba(255,255,255,0.6);
-    border-radius:999px;
-    border-color: transparent;
-    a{
-       text-decoration: none;
-    }
-    
-    }
+
+.home .header .navbar .toggle:hover {
+  background: rgba(255, 255, 255, 0.95);
 }
-.home .home-details{
-    display:flex;
-    flex-direction: row;
+
+.home .header .btn {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
 }
-.home-details .profile{
-    padding-top: 1%;
-    padding-left:9%;
-    margin-right:-40px;
-    padding:auto;
+
+.home .header .btn .connects {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 130px;
+  height: 40px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #000000;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
 }
-.home-details .profile h1{
-    margin-top: 60px;
-    margin-bottom: -80px;
-    font-size:75px;
-    font-weight: 550;
-    margin-right:-30px;
-    
+
+.home .header .btn .connects:hover {
+  background: rgba(255, 255, 255, 0.9);
 }
-.home-details .profile .name{
-    color:rgba(255, 100, 90, 0.8);
-    padding-bottom: 20px;
+
+.home .home-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 48px 100px 0;
 }
-.home-details .profile-contents{
-    margin-top: 25px;
-    padding-top:20px;
-    max-width: 530px;
-    overflow-wrap: anywhere;
-     line-height: 1.4;
-    .title{
-        font-size: 25px;
-        color:rgba(0,0,0,0.6);
-    }
-    .desc{
-        font-size:23px;
-        color:rgba(0,0,0,0.7);
-    }
+
+.home-details .profile {
+  flex: 1;
+  min-width: 0;
 }
-.extra .view{
-    margin-top:10px;
-    margin-left: 20px;
-   font-size:20px;
-    width:150px;
-    height:40px;
-    background:rgba(255, 100, 90, 0.8);
-    border-radius:999px;
-    border-color: transparent;
-    color:white;
-    a{
-        text-decoration: none;
-    }
+
+.home-details .profile h1 {
+  margin: 0;
+  font-size: 75px;
+  font-weight: 550;
+  line-height: 1.08;
+  color: #000000;
 }
-.extra .about{
-    margin-left: 20px;
-    font-size:15px;
-    width:120px;
-    height:40px;
-    background:rgba(255,255,255,0.6);
-    border-radius:999px;
-    border-color: transparent;
-    a{
-        text-decoration: none;
-    }
+
+.home-details .profile .name {
+  color: rgba(255, 100, 90, 0.8);
+  padding-bottom: 16px;
+}
+
+.home-details .profile-contents {
+  max-width: 530px;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.home-details .profile-contents .title {
+  margin: 16px 0;
+  font-size: 25px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.home-details .profile-contents .title strong {
+  font-weight: 600;
+  color: rgba(0, 0, 0, 0.8);
+}
+
+.home-details .profile-contents .desc {
+  margin: 16px 0;
+  font-size: 23px;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.home-details .extra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.home-details .extra .view,
+.home-details .extra .about {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.home-details .extra .view {
+  width: 135px;
+  background: rgba(255, 100, 90, 0.8);
+  color: #ffffff;
+}
+
+.home-details .extra .view:hover {
+  background: rgba(255, 100, 90, 0.95);
+}
+
+.home-details .extra .about {
+  width: 125px;
+  background: rgba(255, 255, 255, 0.6);
+  color: #000000;
+}
+
+.home-details .extra .about:hover {
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.home-details .img {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.home-details .img .image {
+  width: min(100%, 480px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 12px;
 }
