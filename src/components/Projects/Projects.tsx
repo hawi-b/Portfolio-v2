@@ -17,7 +17,7 @@ function Projects() {
         <div className="all-projects">
           <a
             className="view-all-btn"
-            href="https://github.com/hawi-b"
+            href="https://github.com/lattekiki"
             target="_blank"
             rel="noreferrer"
           >

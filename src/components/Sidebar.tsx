@@ -66,7 +66,7 @@ function Sidebar({ onClose }: SidebarProps) {
 
         <a
           className="sidebar-connect"
-          href="https://linkedin.com/in/yourusername"
+          href="https://www.linkedin.com/in/hawi-ketema-bacha-24b86824b/"
           target="_blank"
           rel="noreferrer"
           onClick={onClose}

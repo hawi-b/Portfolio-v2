@@ -28,7 +28,7 @@ function Contact() {
             <i className="fa-solid fa-envelope" aria-hidden="true"></i>
           </a>
           <a
-            href="https://github.com/hawi-b"
+            href="https://github.com/lattekiki"
             target="_blank"
             rel="noreferrer"
             aria-label="GitHub profile"

@@ -50,7 +50,7 @@ function Home() {
 
       <div className="home-details">
         <div className="profile">
-          <h1>Hi, I&apos;m</h1>
+          <h1>Hi, I'm</h1>
           <h1 className="name">Hawi K. Bacha</h1>
           <div className="profile-contents">
             <p className="title">
