@@ -1,14 +1,26 @@
-@import "tailwindcss";
+html {
+  scroll-behavior: smooth;
+  min-height: 100%;
+  background:
+    radial-gradient(
+      circle at 80% 15%,
+      rgba(255, 100, 90, 0.5),
+      transparent 40%
+    ),
+    #f7f0eb;
+  background-repeat: no-repeat;
+}
 
-@custom-variant tablet (@media (max-width: 1024px));
-@custom-variant phone (@media (max-width: 640px));
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: Calibri, "Segoe UI", system-ui, sans-serif;
+  color: rgba(0, 0, 0, 0.85);
+}
 
-:root{
-    background:
-        radial-gradient(
-            circle at 80% 15%,
-            rgba(255, 100, 90, 0.5),
-            transparent 40%
-        ),
-        #f7f0eb;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
