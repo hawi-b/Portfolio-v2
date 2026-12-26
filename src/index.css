@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@custom-variant tablet (@media (max-width: 1024px));
+@custom-variant phone (@media (max-width: 640px));
+
+:root{
+    background:
+        radial-gradient(
+            circle at 80% 15%,
+            rgba(255, 100, 90, 0.5),
+            transparent 40%
+        ),
+        #f7f0eb;
+}
